@@ -36,7 +36,7 @@ fun AppNavHost(
             com.example.myprojectsportfolio.projects.diceroller.DiceRollerScreen()
         }
         composable("taskmanager") {
-            PlaceholderScreen(title = "Task Manager")
+            com.example.myprojectsportfolio.projects.taskmanager.TaskManagerScreen()
         }
         composable("quadrant") {
             PlaceholderScreen(title = "Compose Quadrant")

@@ -9,4 +9,6 @@
     <string name="lemonade_lemonade_content_description">Glass of lemonade</string>
     <string name="lemonade_empty_glass_content_description">Empty glass</string>
     <string name="dice_roll">Roll</string>
+    <string name="taskmanager_all_tasks_completed">All tasks completed</string>
+    <string name="taskmanager_nice_work">Nice work!</string>
 </resources>
