@@ -20,7 +20,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             MyProjectsPortfolioTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    homescreen(
+                    HomeScreen(
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
