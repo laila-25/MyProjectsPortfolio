@@ -30,7 +30,7 @@ fun AppNavHost(
             )
         }
         composable("lemonade") {
-            PlaceholderScreen(title = "Lemonade")
+            com.example.myprojectsportfolio.projects.lemonade.LemonadeScreen()
         }
         composable("diceroller") {
             PlaceholderScreen(title = "Dice Roller")
