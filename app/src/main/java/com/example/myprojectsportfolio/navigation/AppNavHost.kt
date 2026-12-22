@@ -33,7 +33,7 @@ fun AppNavHost(
             com.example.myprojectsportfolio.projects.lemonade.LemonadeScreen()
         }
         composable("diceroller") {
-            PlaceholderScreen(title = "Dice Roller")
+            com.example.myprojectsportfolio.projects.diceroller.DiceRollerScreen()
         }
         composable("taskmanager") {
             PlaceholderScreen(title = "Task Manager")
