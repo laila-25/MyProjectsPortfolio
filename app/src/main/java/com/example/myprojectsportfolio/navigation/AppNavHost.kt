@@ -42,7 +42,7 @@ fun AppNavHost(
             com.example.myprojectsportfolio.projects.quadrant.ComposeQuadrantScreen()
         }
         composable("products") {
-            PlaceholderScreen(title = "Products App")
+            com.example.myprojectsportfolio.projects.products.ProductsAppScreen()
         }
         composable("practicebasics") {
             PlaceholderScreen(title = "Practice Compose Basics")

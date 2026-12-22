@@ -19,4 +19,7 @@
     <string name="quadrant_row_desc">A layout composable that places its children in a horizontal sequence.</string>
     <string name="quadrant_column_title">Column composable</string>
     <string name="quadrant_column_desc">A layout composable that places its children in a vertical sequence.</string>
+    <string name="products_error_loading_products">Failed to load products. Please try again.</string>
+    <string name="products_retry">Retry</string>
+    <string name="products_product_price">$%1$.2f</string>
 </resources>
