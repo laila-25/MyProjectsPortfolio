@@ -39,7 +39,7 @@ fun AppNavHost(
             com.example.myprojectsportfolio.projects.taskmanager.TaskManagerScreen()
         }
         composable("quadrant") {
-            PlaceholderScreen(title = "Compose Quadrant")
+            com.example.myprojectsportfolio.projects.quadrant.ComposeQuadrantScreen()
         }
         composable("products") {
             PlaceholderScreen(title = "Products App")
